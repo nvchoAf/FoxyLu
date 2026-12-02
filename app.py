@@ -8,7 +8,7 @@ import streamlit as st
 from sklearn.metrics import confusion_matrix, f1_score, recall_score, precision_score
 from features import RAW, NUM, CAT, validate
 
-ROOT=Path(__file__).resolve().parent/'artifacts'
+ROOT=Path(__file__).resolve().parent
 st.set_page_config(page_title='Bank Marketing | Grupo 12',page_icon='📊',layout='wide')
 @st.cache_resource
 def load():
