@@ -1,0 +1,186 @@
+{
+  "metrics": {
+    "Dummy mayoritario": {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc": 0.5
+    },
+    "Boosting balanceado": {
+      "f1": 0.3749481542928246,
+      "recall": 0.5413173652694611,
+      "precision": 0.2868020304568528,
+      "auc": 0.736337490693376
+    }
+  },
+  "cm": [
+    [
+      5093,
+      1124
+    ],
+    [
+      383,
+      452
+    ]
+  ],
+  "report": {
+    "no": {
+      "precision": 0.9300584368151936,
+      "recall": 0.8192054045359498,
+      "f1-score": 0.8711194731890874,
+      "support": 6217.0
+    },
+    "yes": {
+      "precision": 0.2868020304568528,
+      "recall": 0.5413173652694611,
+      "f1-score": 0.3749481542928246,
+      "support": 835.0
+    },
+    "accuracy": 0.7863017583664209,
+    "macro avg": {
+      "precision": 0.6084302336360232,
+      "recall": 0.6802613849027055,
+      "f1-score": 0.623033813740956,
+      "support": 7052.0
+    },
+    "weighted avg": {
+      "precision": 0.8538929377639721,
+      "recall": 0.7863017583664209,
+      "f1-score": 0.8123697495251084,
+      "support": 7052.0
+    }
+  },
+  "schema": {
+    "ranges": {
+      "age": [
+        18,
+        95
+      ],
+      "balance": [
+        -8019,
+        102127
+      ],
+      "pdays": [
+        -1,
+        854
+      ],
+      "previous": [
+        0,
+        275
+      ]
+    },
+    "categories": {
+      "job": [
+        "admin.",
+        "blue-collar",
+        "entrepreneur",
+        "housemaid",
+        "management",
+        "retired",
+        "self-employed",
+        "services",
+        "student",
+        "technician",
+        "unemployed",
+        "unknown"
+      ],
+      "marital": [
+        "divorced",
+        "married",
+        "single"
+      ],
+      "education": [
+        "primary",
+        "secondary",
+        "tertiary",
+        "unknown"
+      ],
+      "default": [
+        "no",
+        "yes"
+      ],
+      "housing": [
+        "no",
+        "yes"
+      ],
+      "loan": [
+        "no",
+        "yes"
+      ],
+      "poutcome": [
+        "failure",
+        "other",
+        "success",
+        "unknown"
+      ]
+    }
+  },
+  "best_params": {
+    "model__learning_rate": 0.05,
+    "model__max_leaf_nodes": 7
+  },
+  "use_features": false,
+  "n_test": 7052,
+  "n_train": 28208,
+  "n_clean": 35260,
+  "n_sample": 36168,
+  "n_raw": 45211,
+  "raw_duplicates": 0,
+  "removed": 908,
+  "near_count": 4931,
+  "close_count": 596,
+  "final_encoded": 33,
+  "k": 7,
+  "pca_var": 0.8000531403922815,
+  "n_encoded": 36,
+  "cv_f1": 0.36392483653265034,
+  "prev": [
+    {
+      "poutcome": "unknown",
+      "n": 29564,
+      "tasa": 9.21729130023001
+    },
+    {
+      "poutcome": "failure",
+      "n": 3922,
+      "tasa": 12.060173380928099
+    },
+    {
+      "poutcome": "other",
+      "n": 1461,
+      "tasa": 16.83778234086242
+    },
+    {
+      "poutcome": "success",
+      "n": 1221,
+      "tasa": 64.45536445536445
+    }
+  ],
+  "age": [
+    {
+      "age": "≤29",
+      "n": 4181,
+      "tasa": 17.60344415211672
+    },
+    {
+      "age": "30–39",
+      "n": 14485,
+      "tasa": 10.555747324818778
+    },
+    {
+      "age": "40–49",
+      "n": 9322,
+      "tasa": 9.096760351855824
+    },
+    {
+      "age": "50–59",
+      "n": 6747,
+      "tasa": 9.500518749073663
+    },
+    {
+      "age": "60+",
+      "n": 1433,
+      "tasa": 33.28681088625262
+    }
+  ]
+}

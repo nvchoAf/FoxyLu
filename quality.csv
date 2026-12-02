@@ -1,0 +1,18 @@
+,tipo,descripcion,nulos,unknown,faltantes_pct
+age,int64,Edad (años),0,0,0.0
+job,object,Ocupación,0,288,0.6370131162770122
+marital,object,Estado civil,0,0,0.0
+education,object,Educación,0,1857,4.1074074893278185
+default,object,Mora crediticia,0,0,0.0
+balance,int64,Saldo anual medio (EUR),0,0,0.0
+housing,object,Crédito hipotecario,0,0,0.0
+loan,object,Crédito personal,0,0,0.0
+contact,object,Canal del último contacto,0,13020,28.798301298356595
+day,int64,Día del último contacto,0,0,0.0
+month,object,Mes del último contacto,0,0,0.0
+duration,int64,Duración llamada (s),0,0,0.0
+campaign,int64,Contactos campaña actual,0,0,0.0
+pdays,int64,Días desde contacto previo (-1: ninguno),0,0,0.0
+previous,int64,Contactos anteriores,0,0,0.0
+poutcome,object,Resultado campaña previa,0,36959,81.74780473778505
+y,object,Suscripción a depósito,0,0,0.0

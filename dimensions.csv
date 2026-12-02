@@ -1,0 +1,13 @@
+,paso,antes,despues
+0,Muestra estratificada,45211 × 17,36168 × 17
+1,Excluir datos campaña actual,36168 × 17,36168 × 12
+2,Eliminar perfiles idénticos,36168 × 12,35260 × 12
+3,Separar objetivo,35260 × 12,35260 × 11
+4,Entrenamiento,35260 × 11,28208 × 11
+5,Prueba,35260 × 11,7052 × 11
+6,Tres atributos nuevos,28208 × 11,28208 × 14
+7,Escalado y one-hot (train),28208 × 14,28208 × 36
+8,Mismo tratamiento test,7052 × 11,7052 × 36
+9,PCA exploratorio (no usado),28208 × 36,28208 × 7
+10,Codificación final train,28208 × 11,28208 × 33
+11,Codificación final test,7052 × 11,7052 × 33
